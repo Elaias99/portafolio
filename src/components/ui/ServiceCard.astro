@@ -1,0 +1,19 @@
+---
+import '../../styles/components/service-card.css';
+
+interface Props {
+	icon: string;
+	title: string;
+	description: string;
+}
+
+const { icon, title, description } = Astro.props;
+---
+
+<article class="service-card" data-reveal="up" data-tilt>
+	<span class="service-card__icon" aria-hidden="true">
+		<i class={`ph ${icon}`}></i>
+	</span>
+	<h3>{title}</h3>
+	<p>{description}</p>
+</article>

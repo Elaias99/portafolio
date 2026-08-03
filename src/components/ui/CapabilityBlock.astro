@@ -1,0 +1,26 @@
+---
+interface Props {
+	icon: string;
+	title: string;
+	description: string;
+	emphasis?: boolean;
+	counterValue?: number;
+}
+
+const { icon, title, description, emphasis = false, counterValue } = Astro.props;
+---
+
+<article class:list={['capability-block', { 'capability-block--emphasis': emphasis }]} data-reveal="up">
+	<span class="capability-block__icon" aria-hidden="true">
+		<i class={`ph ${icon}`}></i>
+	</span>
+	<h3
+		data-counter-target={counterValue}
+		data-counter-prefix={counterValue === undefined ? undefined : '+'}
+		data-counter-suffix={counterValue === undefined ? undefined : ' años'}
+	>
+		{title}
+	</h3>
+	<p>{description}</p>
+	<span class="capability-block__accent" aria-hidden="true"></span>
+</article>

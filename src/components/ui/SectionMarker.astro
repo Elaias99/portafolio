@@ -1,0 +1,16 @@
+---
+import '../../styles/components/section-marker.css';
+
+interface Props {
+	number: string;
+	label: string;
+}
+
+const { number, label } = Astro.props;
+---
+
+<p class="section-marker" data-reveal="up">
+	<span>{number}</span>
+	<span aria-hidden="true">/</span>
+	<strong>{label}</strong>
+</p>

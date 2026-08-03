@@ -1,0 +1,43 @@
+---
+import SectionMarker from '../ui/SectionMarker.astro';
+import ServiceCard from '../ui/ServiceCard.astro';
+import '../../styles/sections/services.css';
+---
+
+<section class="services" id="servicios" aria-labelledby="services-title">
+	<SectionMarker number="04" label="Servicios" />
+
+	<div class="services__panel">
+		<div class="services__cards" aria-label="Áreas de servicio">
+			<ServiceCard
+				icon="ph-browser"
+				title="Landing pages"
+				description="Sitios rápidos, claros y enfocados en convertir visitantes en clientes."
+			/>
+			<ServiceCard
+				icon="ph-database"
+				title="Sistemas internos"
+				description="Herramientas personalizadas para gestionar procesos, datos y equipos con eficiencia."
+			/>
+			<ServiceCard
+				icon="ph-tree-structure"
+				title="Automatización"
+				description="Flujos y tareas conectadas para ahorrar tiempo y reducir trabajo manual."
+			/>
+			<ServiceCard
+				icon="ph-chart-line-up"
+				title="Datos y reportes"
+				description="Dashboards, visualización y reportes para entender mejor la operación."
+			/>
+		</div>
+
+		<div class="services__intro" data-reveal="right">
+			<h2 id="services-title">Servicios.</h2>
+			<p>
+				Soluciones digitales pensadas para simplificar procesos, mejorar productos y convertir ideas
+				en sistemas funcionales.
+			</p>
+			<span aria-hidden="true"></span>
+		</div>
+	</div>
+</section>

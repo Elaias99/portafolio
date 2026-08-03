@@ -1,0 +1,22 @@
+---
+interface Props {
+	title: string;
+	description: string;
+	href: string;
+	icon: string;
+	variant?: 'dark' | 'light';
+}
+
+const { title, description, href, icon, variant = 'light' } = Astro.props;
+---
+
+<a class:list={['action-card', `action-card--${variant}`]} href={href} data-tilt>
+	<span class="action-card__icon" aria-hidden="true">
+		<i class={`ph ${icon}`}></i>
+	</span>
+	<span class="action-card__copy">
+		<strong>{title}</strong>
+		<small>{description}</small>
+	</span>
+	<i class="ph ph-arrow-right action-card__arrow" aria-hidden="true"></i>
+</a>

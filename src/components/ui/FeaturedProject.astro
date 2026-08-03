@@ -1,0 +1,23 @@
+---
+import '../../styles/components/featured-project.css';
+
+interface Props {
+	title: string;
+	description: string;
+	tags: string[];
+}
+
+const { title, description, tags } = Astro.props;
+---
+
+<article class="featured-project" data-reveal="left" data-tilt>
+	<p class="featured-project__eyebrow">Proyecto destacado</p>
+	<span class="featured-project__accent" aria-hidden="true"></span>
+	<h3>{title}</h3>
+	<p class="featured-project__description">{description}</p>
+
+	<div class="featured-project__divider" aria-hidden="true"></div>
+	<ul class="featured-project__tags" aria-label="Tecnologías utilizadas">
+		{tags.map((tag) => <li>{tag}</li>)}
+	</ul>
+</article>

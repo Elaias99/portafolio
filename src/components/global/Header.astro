@@ -1,0 +1,43 @@
+---
+import '../../styles/components/header.css';
+
+const navigation = [
+	{ label: 'Inicio', href: '#inicio' },
+	{ label: 'Sobre mí', href: '#sobre-mi' },
+	{ label: 'Servicios', href: '#servicios' },
+	{ label: 'Proyectos', href: '#proyectos' },
+];
+---
+
+<header class="site-header" data-site-header data-page-enter data-page-delay="1">
+	<a class="brand-mark" href="#inicio" aria-label="EC, volver al inicio">EC</a>
+
+	<button
+		class="menu-toggle"
+		type="button"
+		aria-label="Abrir menú"
+		aria-expanded="false"
+		aria-controls="primary-navigation"
+		data-menu-toggle
+	>
+		<i class="ph ph-list" aria-hidden="true"></i>
+	</button>
+
+	<nav class="primary-navigation" id="primary-navigation" aria-label="Navegación principal" data-menu>
+		<ul>
+			{
+				navigation.map((item) => (
+					<li>
+						<a href={item.href}>{item.label}</a>
+					</li>
+				))
+			}
+		</ul>
+	</nav>
+
+	<a class="header-contact" href="#contacto">Hablemos</a>
+</header>
+
+<script>
+	import '../../scripts/header-navigation';
+</script>

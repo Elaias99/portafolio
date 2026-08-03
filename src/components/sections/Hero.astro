@@ -1,0 +1,35 @@
+---
+import ActionCard from '../ui/ActionCard.astro';
+import '../../styles/sections/hero.css';
+---
+
+<section class="hero" aria-labelledby="hero-title" data-motion-hero>
+	<div class="hero__content">
+		<h1 id="hero-title" class="hero__title">
+			<span class="hero__line"><span data-hero-line data-page-delay="1">Construyo</span></span>
+			<span class="hero__line"><span data-hero-line data-page-delay="2">Sistemas</span></span>
+			<span class="hero__line"><span data-hero-line data-page-delay="3">Que simplifican</span></span>
+		</h1>
+
+		<p class="hero__summary" data-page-enter data-page-delay="4">
+			Desarrollo productos web y sistemas internos a medida para empresas que buscan eficiencia,
+			control y escalabilidad. Me enfoco en soluciones prácticas, limpias y fáciles de mantener.
+		</p>
+
+		<div class="hero__actions" aria-label="Acciones principales" data-page-enter data-page-delay="5">
+			<ActionCard
+				title="Ver proyectos"
+				description="Explora casos de éxito y soluciones desarrolladas."
+				href="#proyectos"
+				icon="ph-folder-simple"
+				variant="dark"
+			/>
+			<ActionCard
+				title="Hablemos"
+				description="Cuéntame tu proyecto y trabajemos juntos."
+				href="#contacto"
+				icon="ph-chat-circle"
+			/>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,62 @@
+---
+import FeaturedProject from '../ui/FeaturedProject.astro';
+import ProjectCard from '../ui/ProjectCard.astro';
+import SectionMarker from '../ui/SectionMarker.astro';
+import '../../styles/sections/projects.css';
+---
+
+<section class="projects" id="proyectos" aria-labelledby="projects-title">
+	<SectionMarker number="05" label="Proyectos" />
+
+	<div class="projects__layout">
+		<div class="projects__intro" data-reveal="right">
+			<h2 id="projects-title">Proyectos</h2>
+			<p>
+				Una selección de soluciones desarrolladas para optimizar operaciones, automatizar procesos
+				y transformar ideas en productos digitales funcionales.
+			</p>
+		</div>
+
+		<FeaturedProject
+			title="ERP interno"
+			description="Sistema integral para la gestión de procesos, inventario, usuarios y reportes. Diseñado para mejorar el control operativo y facilitar la toma de decisiones."
+			tags={[
+				'Laravel',
+				'PHP',
+				'MySQL',
+				'Livewire',
+				'Roles y permisos',
+				'Reportes',
+				'API REST',
+				'Automatización',
+			]}
+		/>
+
+		<div class="projects__cards" aria-label="Selección de proyectos">
+			<ProjectCard
+				icon="ph-browser"
+				title="Nexo comercial"
+				description="Landing enfocada en conversión para presentar servicios y captar solicitudes calificadas."
+				tags={['Astro', 'CSS', 'SEO']}
+			/>
+			<ProjectCard
+				icon="ph-hard-drives"
+				title="Atlas operativo"
+				description="Portal interno para coordinar tareas, responsables y estados de procesos críticos."
+				tags={['Laravel', 'PHP', 'MySQL', 'Livewire']}
+			/>
+			<ProjectCard
+				icon="ph-lightning"
+				title="Flujo cero"
+				description="Automatización de solicitudes repetitivas con validaciones, avisos y seguimiento centralizado."
+				tags={['Laravel', 'API REST', 'Webhooks', 'Scripts']}
+			/>
+			<ProjectCard
+				icon="ph-chart-bar"
+				title="Pulso BI"
+				description="Dashboard ejecutivo para monitorear métricas, detectar cambios y apoyar decisiones."
+				tags={['MySQL', 'Charts', 'CSV', 'Filtros']}
+			/>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,21 @@
+:root {
+	--color-canvas: #eee7dc;
+	--color-surface: #f7f1e8;
+	--color-surface-soft: #f2e8dc;
+	--color-ink: #10100f;
+	--color-muted: #3e3b37;
+	--color-line: rgba(16, 16, 15, 0.16);
+	--color-accent: #a86f1c;
+	--color-focus: #b87818;
+	--font-display: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+	--font-body: 'Space Grotesk Variable', 'Helvetica Neue', Arial, sans-serif;
+	--frame-radius: 30px;
+	--card-radius: 18px;
+	--page-gutter: clamp(1rem, 4vw, 4.5rem);
+	--content-max: 1450px;
+	--shadow-frame: 0 18px 50px rgba(48, 39, 28, 0.08), 0 2px 8px rgba(48, 39, 28, 0.06);
+	--motion-fast: 180ms;
+	--motion-base: 620ms;
+	--motion-slow: 900ms;
+	--ease-out-expressive: cubic-bezier(0.16, 1, 0.3, 1);
+}

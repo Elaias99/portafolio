@@ -1,0 +1,61 @@
+---
+import '../../styles/components/footer.css';
+
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="site-footer" id="contacto" aria-labelledby="footer-title">
+	<div class="site-footer__top" data-reveal="up">
+		<div>
+			<p class="site-footer__marker">06 / Contacto</p>
+			<h2 id="footer-title">Construyamos<br />algo útil.</h2>
+		</div>
+
+		<a class="site-footer__cta" href="mailto:hola@ecstudio.dev">
+			<span>
+				<strong>Escríbeme</strong>
+				<small>Cuéntame qué necesitas resolver.</small>
+			</span>
+			<i class="ph ph-arrow-up-right" aria-hidden="true"></i>
+		</a>
+	</div>
+
+	<div class="site-footer__details" data-reveal="up">
+		<section class="site-footer__about" id="sobre-mi" aria-labelledby="about-title">
+			<p class="site-footer__label">Sobre mí</p>
+			<h3 id="about-title">EC</h3>
+			<p>
+				Desarrollo productos web y sistemas internos claros, mantenibles y enfocados en resolver
+				problemas reales.
+			</p>
+		</section>
+
+		<div class="site-footer__contact">
+			<div>
+				<p class="site-footer__label">Correo</p>
+				<a href="mailto:hola@ecstudio.dev">hola@ecstudio.dev</a>
+			</div>
+			<div>
+				<p class="site-footer__label">Ubicación</p>
+				<p>Santiago, Chile</p>
+			</div>
+			<div>
+				<p class="site-footer__label">Disponibilidad</p>
+				<p>Agenda abierta · 2026</p>
+			</div>
+		</div>
+	</div>
+
+	<div class="site-footer__bottom" data-reveal="up">
+		<a class="site-footer__brand" href="#inicio" aria-label="EC, volver al inicio">EC</a>
+
+		<nav aria-label="Navegación del pie de página">
+			<a href="#inicio">Inicio</a>
+			<a href="#experiencia">Experiencia</a>
+			<a href="#servicios">Servicios</a>
+			<a href="#proyectos">Proyectos</a>
+		</nav>
+
+		<p>© {currentYear} EC. Diseñado y desarrollado con Astro.</p>
+	</div>
+</footer>

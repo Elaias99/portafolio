@@ -1,0 +1,59 @@
+---
+import CapabilityBlock from '../ui/CapabilityBlock.astro';
+import SectionMarker from '../ui/SectionMarker.astro';
+import '../../styles/sections/experience.css';
+---
+
+<section class="experience" id="experiencia" aria-labelledby="experience-title">
+	<SectionMarker number="03" label="Experiencia" />
+
+	<div class="experience__grid">
+		<div class="experience__rail experience__rail--left">
+			<CapabilityBlock
+				icon="ph-briefcase"
+				title="+2 años"
+				description="experiencia real"
+				counterValue={2}
+				emphasis
+			/>
+			<CapabilityBlock
+				icon="ph-hard-drives"
+				title="Sistemas internos"
+				description="Herramientas para procesos, datos y operación diaria."
+			/>
+		</div>
+
+		<div class="experience__center">
+			<div class="experience__intro" data-reveal="up">
+				<span aria-hidden="true"></span>
+				<p>Experiencia construyendo soluciones para operación, claridad y mantenimiento.</p>
+			</div>
+
+			<h2 id="experience-title" data-reveal="up">Experiencia<br />aplicada.</h2>
+
+			<figure class="experience__rack" data-reveal="scale" data-rack-motion>
+				<img
+					src="/img/rack.png"
+					width="1536"
+					height="1024"
+					alt=""
+					loading="lazy"
+					decoding="async"
+				/>
+			</figure>
+		</div>
+
+		<div class="experience__rail experience__rail--right">
+			<CapabilityBlock
+				icon="ph-lightning"
+				title="Automatización"
+				description="Flujos que reducen tareas manuales y mejoran tiempos."
+			/>
+			<CapabilityBlock
+				icon="ph-chart-bar"
+				title="Datos y reportes"
+				description="Dashboards y reportes claros para seguimiento y decisión."
+			/>
+		</div>
+	</div>
+</section>

@@ -1,0 +1,23 @@
+---
+import '../../styles/components/project-card.css';
+
+interface Props {
+	icon: string;
+	title: string;
+	description: string;
+	tags: string[];
+}
+
+const { icon, title, description, tags } = Astro.props;
+---
+
+<article class="project-card" data-reveal="up" data-tilt>
+	<span class="project-card__icon" aria-hidden="true">
+		<i class={`ph ${icon}`}></i>
+	</span>
+	<h3>{title}</h3>
+	<p>{description}</p>
+	<ul class="project-card__tags" aria-label="Tecnologías utilizadas">
+		{tags.map((tag) => <li>{tag}</li>)}
+	</ul>
+</article>
